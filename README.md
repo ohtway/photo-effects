@@ -4,7 +4,7 @@ A collection of small, standalone photo effects. Each effect runs locally and sa
 
 ## Halftone
 
-Inspired by the tiny ink dots in a printed CD booklet, [Halftone](effects/halftone/Halftone.command) simulates four overlapping ink screens. The dots grow in darker areas and leave more paper visible in the highlights.
+[Halftone](effects/halftone/Halftone.command) layers cyan, magenta, yellow and black dots to simulate a printed photo. Larger dots create shadows. Smaller dots let the paper show through.
 
 | Original | Halftone |
 | --- | --- |
@@ -30,11 +30,11 @@ The script accepts JPEG, HEIC, PNG and TIFF images. It applies the camera orient
 
 ### Adjust the print
 
-Edit the constants near the top of [Halftone.command](effects/halftone/Halftone.command), save, and run it again. Use decimal values like `600.0` so Swift treats them as floating-point numbers.
+Edit the four settings at the top of [Halftone.command](effects/halftone/Halftone.command), save, and rerun the script.
 
 | Setting | Default | What changes |
 | --- | --- | --- |
-| `dotsAcrossLongEdge` | `500.0` | Increase for finer dots. Try `280.0` for a coarser print. |
+| `dotsAcrossLongEdge` | `500` | Increase for finer dots. Try `280` for a coarser print. |
 | `inkStrength` | `0.68` | Blend from the original at 0 to the full effect at 1. |
 | `warmth` | `0.36` | Increase toward 1 for warmer paper. |
 | `softness` | `0.42` | Increase toward 1 to soften dot edges. |

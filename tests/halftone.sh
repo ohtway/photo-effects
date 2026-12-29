@@ -25,6 +25,10 @@ test -s "$tmp/Sample photo-halftone-2.png"
 cmp "$tmp/first.png" "$output"
 cmp "$fixture" "$input"
 
+# Terminal may escape spaces instead of quoting the whole path.
+printf '%s\n' "$tmp/Sample\ photo.png" | "$tool"
+cmp "$output" "$tmp/Sample photo-halftone-3.png"
+
 if "$tool" "$tmp/missing.png" 2>/dev/null; then
     echo "Expected an error for a missing input" >&2
     exit 1
