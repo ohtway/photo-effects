@@ -1,0 +1,4 @@
+.DS_Store
+*-halftone.png
+*-halftone-[0-9]*.png
+!effects/halftone/examples/sunset-halftone.png
